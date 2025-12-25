@@ -1,0 +1,10 @@
+<h1>Todo List</h1>
+<a href="{% url 'task_add' %}">Create Task</a>
+
+<ul>
+{% for task in tasks %}
+<li>
+  <a href="{% url 'task_detail' task.slug %}">{{ task.title }}</a>
+</li>
+{% endfor %}
+</ul>
